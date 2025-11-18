@@ -1,0 +1,25 @@
+
+  .item {
+        background-color:plum;
+        height: 80px;
+        width: 100px;
+        margin: 10px;
+        font-size: 18px;
+        text-align: center;
+        padding: 10px;
+        border-radius: 10px;
+        border: solid 1px white;
+      }
+
+      .box {
+        height: 200px;
+        width: 600px;
+        display: flex; background-color: skyblue;
+        padding: 5px;
+        border-radius: 5px;
+        box-shadow: 8px 6px gray;
+      }
+      .btn{
+        background-color: blueviolet;
+        color: bisque;
+      }
