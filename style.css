@@ -1,25 +1,23 @@
+body {
+  font-family: Arial, sans-serif;
+}
 
-  .item {
-        background-color:plum;
-        height: 80px;
-        width: 100px;
-        margin: 10px;
-        font-size: 18px;
-        text-align: center;
-        padding: 10px;
-        border-radius: 10px;
-        border: solid 1px white;
-      }
-
-      .box {
-        height: 200px;
-        width: 600px;
-        display: flex; background-color: skyblue;
-        padding: 5px;
-        border-radius: 5px;
-        box-shadow: 8px 6px gray;
-      }
-      .btn{
-        background-color: blueviolet;
-        color: bisque;
-      }
+.section-box {
+  background-color:powderblue;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 80px;
+  border: 2px solid purple;
+}
+.tool-card {
+  height: 130px;
+  width: 160px;
+  background-color:lavender;
+  border: 2px solid black;
+  border-radius: 10px;
+  display: inline-block;
+  margin: 10px;
+  text-align: center;
+  padding-top: 40px;
+  font-weight: bold;
+}
